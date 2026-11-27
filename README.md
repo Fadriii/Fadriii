@@ -26,6 +26,9 @@
     <a href="https://steamcommunity.com/profiles/76561199143112548/">
     <img src="https://go-skill-icons.vercel.app/api/icons?i=steam" />
   </a>
+   <a href="https://x.com/fadrizi_">
+    <img src="https://go-skill-icons.vercel.app/api/icons?i=x" />
+  </a>
 </p>
 
 <div align="center">
